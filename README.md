@@ -64,3 +64,6 @@ Optional [project templates](templates/README.md) include a
 
 For a new project, follow the [repository setup guide](repository-setup.md)
 and track remaining work in the [project setup roadmap](project-setup-roadmap.md).
+
+## Human-only merge test
+Baseline test: no protection configured yet.
