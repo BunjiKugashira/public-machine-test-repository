@@ -1,12 +1,17 @@
 /**
  * Returns the sum of the given array of numbers.
  *
- * Not implemented yet: this stub exists so tests can run against the
- * declared interface. See test/sum.test.mjs.
- *
  * @param {number[]} numbers
  * @returns {number}
+ * @throws {TypeError} If an element is not a number.
  */
 export function sum(numbers) {
-  throw new Error("sum() is not implemented yet.");
+  let total = 0;
+  for (const number of numbers) {
+    if (typeof number !== "number") {
+      throw new TypeError(`Expected a number, got ${typeof number}.`);
+    }
+    total += number;
+  }
+  return total;
 }
