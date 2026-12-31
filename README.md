@@ -41,6 +41,11 @@ The [GitHub setup configuration](github/README.md) contains importable
 The [contribution guidelines](contribution-guidelines/README.md) define the
 shared rules for contributors.
 
+The [application source code](src/README.md) contains the implementation
+modules.
+
+The [test area](test/README.md) contains the application tests.
+
 Optional [project templates](templates/README.md) include a
 [Docker starting point](templates/docker/) and its
 [GitHub integration](templates/docker/.github/), including
